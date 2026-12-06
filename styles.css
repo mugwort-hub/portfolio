@@ -593,6 +593,26 @@ h1 {
   border-top: 1px solid var(--line);
   padding-top: 28px;
 }
+.langs {
+  margin-top: clamp(24px, 3vw, 32px);
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+.langs-title {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  font-size: 9.5px;
+  font-weight: 400;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.langs-list {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 40px);
+}
+
 .caps-title {
   font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
   font-size: 9.5px;
@@ -715,7 +735,7 @@ h1 {
   .numbers { border-block: 0; }
   .num { border-top: 1px solid var(--line); padding-inline: 0; }
   .num:nth-child(1), .num:nth-child(2) { border-top: 0; }
-  .edu, .caps { grid-template-columns: 1fr; }
+  .edu, .caps, .langs-list { grid-template-columns: 1fr; }
   .project { grid-template-columns: 28px minmax(0, 1fr); }
   .project-meta { white-space: normal; }
   .foot-links { gap: 8px 20px; }
@@ -754,9 +774,11 @@ h1 {
     background: #fff;
     color: #111;
     border-top: 1px solid #ccc;
-    padding-top: 14pt;
-    margin-top: 10pt;
+    padding-top: 12pt;
+    padding-bottom: 0;
+    margin-top: 4pt;
   }
+  .foot-bottom { margin-top: 10pt; }
   .foot-mail { border-bottom: none; font-size: 12pt; margin-top: 8pt; }
   .foot-title { font-size: 16pt; }
   .foot-bottom { border-top: 1px solid #ddd; margin-top: 14pt; color: #555; }
