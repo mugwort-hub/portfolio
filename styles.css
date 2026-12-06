@@ -2,6 +2,37 @@
    심새날 · Saenal Sim — editorial resume
    ========================================================================== */
 
+/* ---------- fonts (self-hosted, subset) ---------- */
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --paper: #f4f2ec;
   --paper-2: #eeece4;
@@ -28,7 +59,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont,
     system-ui, "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.75;
@@ -160,7 +191,7 @@ strong { font-weight: 500; }
 h1 {
   margin-top: clamp(20px, 3vw, 34px);
   font-size: clamp(4rem, 12.6vw, 9.2rem);
-  font-weight: 450;
+  font-weight: 300;
   line-height: .88;
   letter-spacing: -0.055em;
 }
