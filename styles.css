@@ -5,28 +5,28 @@
 /* ---------- fonts (self-hosted, subset) ---------- */
 
 @font-face {
-  font-family: "Pretendard";
+  font-family: "Saenal Sans";
   src: url("fonts/Pretendard-Light.woff2") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Pretendard";
+  font-family: "Saenal Sans";
   src: url("fonts/Pretendard-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Pretendard";
+  font-family: "Saenal Sans";
   src: url("fonts/Pretendard-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Pretendard";
+  font-family: "Saenal Sans";
   src: url("fonts/Pretendard-SemiBold.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
@@ -59,7 +59,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Pretendard", -apple-system, BlinkMacSystemFont,
+  font-family: "Saenal Sans", -apple-system, BlinkMacSystemFont,
     system-ui, "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.75;
