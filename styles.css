@@ -759,6 +759,10 @@ h1 {
   .foot-links { gap: 8px 20px; }
 }
 
+@media (max-width: 340px) {
+  .brand-mark { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
