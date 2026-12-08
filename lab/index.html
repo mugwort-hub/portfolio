@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>심새날 · 포트폴리오 컨셉 랩 — A 선반 / B 서랍 / C 타임라인</title>
-<meta name="description" content="같은 이력서에 프로젝트 섹션만 세 가지 컨셉으로 바꿔 본 비교 페이지. 폰에서 열어 보고 하나를 고르면 됩니다.">
+<title>심새날 · 포트폴리오 컨셉 랩 — A 선반 / B 서랍 / C 타임라인 / D 탑승권 북</title>
+<meta name="description" content="같은 이력서에 프로젝트 섹션만 네 가지 컨셉으로 바꿔 본 비교 페이지. 폰에서 열어 보고 하나를 고르면 됩니다.">
 <meta name="color-scheme" content="light">
 <meta property="og:title" content="심새날 · 포트폴리오 컨셉 랩">
-<meta property="og:description" content="프로젝트 섹션 세 가지 컨셉 비교 — A 선반 · B 서랍 · C 타임라인">
+<meta property="og:description" content="프로젝트 섹션 네 가지 컨셉 비교 — A 선반 · B 서랍 · C 타임라인 · D 탑승권 북">
 <meta property="og:type" content="website">
 <style>
 @font-face {
@@ -225,21 +225,32 @@ h1 {
   text-transform: uppercase;
 }
 
-@media (min-width: 860px) {
+@media (min-width: 700px) {
   .list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(24px, 3vw, 40px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(24px, 3vw, 36px);
   }
   .item {
     display: block;
     border-bottom: 0;
     padding-bottom: 0;
-    padding-right: clamp(18px, 2.4vw, 30px);
+    border-right: 0;
+  }
+  .body { margin-top: 18px; }
+  .shot { aspect-ratio: 39 / 58; }
+}
+
+@media (min-width: 1020px) {
+  .list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(20px, 2.4vw, 32px);
+  }
+  .item {
+    padding-right: clamp(14px, 1.8vw, 22px);
     border-right: 1px solid var(--line-soft);
   }
   .item:last-child { border-right: 0; }
-  .body { margin-top: 20px; }
-  .shot { aspect-ratio: 39 / 58; }
+  .body .d { font-size: 12.5px; }
 }
 
 @media (max-width: 380px) {
@@ -255,10 +266,9 @@ h1 {
     <span>2026.12</span>
   </div>
 
-  <header class="head">
-    <p class="eyebrow"><span>Projects section</span><i aria-hidden="true"></i><span>3 versions</span></p>
-    <h1>프로젝트 섹션,<br>세 가지로 만들어 봤습니다</h1>
-    <p class="lead">나머지 페이지는 모두 같고 프로젝트 부분만 다릅니다. 폰에서 셋 다 열어 보고 마음에 드는 걸 고르면 됩니다.</p>
+  <header class="head">    <p class="eyebrow"><span>Projects section</span><i aria-hidden="true"></i><span>4 versions</span></p>
+    <h1>프로젝트 섹션,<br>네 가지로 만들어 봤습니다</h1>
+    <p class="lead">나머지 페이지는 모두 같고 프로젝트 부분만 다릅니다. 폰에서 넷 다 열어 보고 마음에 드는 걸 고르면 됩니다.</p>
   </header>
 
   <main class="list">
@@ -299,11 +309,23 @@ h1 {
       </div>
     </article>
 
+    <article class="item">
+      <a class="shot" href="d/" aria-label="D 컨셉 탑승권 북 열기">
+        <img src="shots/d-thumb.png" alt="D 컨셉의 프로젝트 섹션 모바일 화면" width="390" height="560" loading="lazy">
+      </a>
+      <div class="body">
+        <span class="k">Concept D</span>
+        <h2>탑승권 북</h2>
+        <p class="d">C의 시기 레일과 영수증 티켓에 A의 손맛을 붙였습니다. 티켓을 누르면 책장처럼 펼쳐지고 작업물 사진이 함께 나옵니다.</p>
+        <a class="go" href="d/">열어보기 <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+
   </main>
 
   <footer class="foot">
     <a class="orig" href="https://mugwort-hub.github.io/portfolio/">지금 쓰는 원본 사이트</a>
-    <span class="note">Same resume · three versions of projects</span>
+    <span class="note">Same resume · four versions of projects</span>
   </footer>
 </div>
 
